@@ -48,8 +48,8 @@ Even if you don't have time to work on pyleecan, sharing your expertise will be 
 Getting started
 ---------------
 
-- [Prerequisites](prerequisite.md)
-- [Install PYLEECAN](get.pyleecan.md)
-- [Project Organization](project.organization.md)
-- [Tutorials](tutorials.md)
-- [Developement Guidelines](development.md)
+- [Prerequisites](prerequisite)
+- [Install PYLEECAN](get.pyleecan)
+- [Project Organization](project.organization)
+- [Tutorials](tutorials)
+- [Developement Guidelines](development)
