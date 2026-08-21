@@ -1,7 +1,7 @@
 Geometry modeler and label Conventions
 --------------------------------------
 
-Pyleecan uses Object Oriented programming to provide a generic geometrical modeler. It converts any geometry pyleecan can handle into a list of generic surfaces and lines that can then be drawn more easily in a FEA software. Then when adding a new topology in pyleecan, it becomes automatically available in all the FEA software pyleecan has a coupling with (FEMM, gmsh,...). A [publication in ICEM 2020](https://pyleecan.org/icem.2020.html) further introduces this concept:
+Pyleecan uses Object Oriented programming to provide a generic geometrical modeler. It converts any geometry pyleecan can handle into a list of generic surfaces and lines that can then be drawn more easily in a FEA software. Then when adding a new topology in pyleecan, it becomes automatically available in all the FEA software pyleecan has a coupling with (FEMM, gmsh,...). A [publication in ICEM 2020](icem.2020) further introduces this concept:
 
 When drawing the machine in a FEA software, first the lines are drawn then the surfaces and boundary condition need to be defined. This article introduces the lamination, surfaces and lines label conventions that enable to link a generic surface/line to the property to set.
 
@@ -20,7 +20,7 @@ Surface label must be unique within the machine to enable defining different pro
 - *surface_type* one from the following list: "Winding", "Magnet", "HoleMag", "HoleVoid", "Ventilation", "Lamination" etc
 - *surface_index* RX-TY-SZ with "R" for Radial, "T" for Tangential and "S" for Slot.
 
-The RTS coordinate system is further details in the corresponding article ([winding/slot](https://pyleecan.org/winding.convention.html), [Holes](https://pyleecan.org/hole.convention.html))
+The RTS coordinate system is further details in the corresponding article ([winding/slot](winding.convention), [Holes](hole.convention))
 For instance the label of the 1st radial layer, 2nd tangential layer of the winding in the 8th slot of the first rotor would be: "Rotor-0_Winding_R0-T1-S7" and is by construction unique.
 
 Line property dictionary:
