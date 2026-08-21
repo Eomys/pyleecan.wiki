@@ -100,7 +100,7 @@ class TestPMSlot10(object):
         assert self.test_obj.slot.W0 == 0.31
 ```
 
-We are using a setup method to setup the widget. [Here](make.a.typical.pyleecan.test.md)
+We are using a setup method to setup the widget. [Here](typical.pyleecan.GUI.test)
 is a tutorial to explain what it is.
 
 We saw how to test the user input in a field. We can also test comboboxes, which is actually easier. Those lines are connecting some widgets containing comboboxes to the need to save when they are edited :
@@ -132,4 +132,4 @@ Similarly to the previous example, __self.test_obj__ is set in the setup_method.
 
 ## To go further
 
-Pytest allow to debug the code during the test. [Here is an another tutorial.](how.to.debug.with.pytest.md)
+Pytest allow to debug the code during the test. [Here is an another tutorial.](how.to.debug.with.pytest)
