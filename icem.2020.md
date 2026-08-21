@@ -39,4 +39,4 @@ roadmap of Pyleecan project is given.
 Pre-print
 ---------
 
-The paper can be downloaded [here](https://www.pyleecan.org/publications/icem2020_pyleecan.pdf).
+The paper is available on [ResearchGate](https://www.researchgate.net/publication/346081533_Design_optimization_of_innovative_electrical_machines_topologies_based_on_Pyleecan_open-source_object-oriented_software)
