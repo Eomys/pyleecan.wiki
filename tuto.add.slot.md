@@ -20,7 +20,7 @@ Step 1: Installing Pyleecan
 To contribute to Pyleecan the first required tool is... Pyleecan. ou
 will first need to install **Python** and an **IDE** (Integrated
 Development Environment), then please follow
-[the procedure](fork.pyleecan.md) to **"fork"
+[the procedure](fork.pyleecan) to **"fork"
 Pyleecan with git**, it will be
 required for the next part of this tutorial.
 
@@ -55,7 +55,7 @@ Step 3: Creating a branch with git
 ----------------------------------
 
 The first step to work on a contribution is to create a "branch on
-git". This [tutorial](creating.branch.md) explains all the steps required to create your own branch.
+git". This [tutorial](creating.branch) explains all the steps required to create your own branch.
 
 Step 4: Creating the class
 --------------------------
@@ -63,7 +63,7 @@ Step 4: Creating the class
 The first modification needed is to create a new Slot class. In Pyleecan
 all the class files are created with a tool known as the **class
 generator**. A dedicated documentation on this tool is available
-[on the website](class.generation.md). In
+[on the website](class.generation). In
 pyleecan/Generator/ClassesRef there is **one csv file for each class**
 of Pyleecan (organized by type/folder). To create a new one, copy/paste
 an existing csv file (for instance *SlotCirc*), rename it and edit it.
@@ -116,7 +116,7 @@ list of method are needed:
 -   comp_surface_wind: Compute the surface of the winding part
 
 The conventions linked to these methods are defined in the
-[following article](slot.convention.md).
+[following article](slot.convention).
 
 In this list, build_geometry and build_geometry_wind are the only two
 mandatory methods to define. All the other can be computed numerically
@@ -199,7 +199,7 @@ we proceed to "cut" this surface according to Nrad, Ntan.
 ### Defining the other methods
 
 All the other method should be more straight forward with the indication
-from the [slot conventions](slot.convention.md). Otherwise, ask for help in the issue related to the slot.
+from the [slot conventions](slot.convention). Otherwise, ask for help in the issue related to the slot.
 
 For *SlotCirc*, as the winding area matches the complete slot,
 comp_surface and comp_surface_wind as well as comp_height and
@@ -218,12 +218,12 @@ will help others to use the slot.
 ## Step 6: Integrating your contribution into PYLEECAN
 
 Now that your slot is ready, you need to share it with the community.
-Please follow this [tutorial](integrate.contribution.md) to submit your modifications to PYLEECAN.
+Please follow this [tutorial](integrate.contribution) to submit your modifications to PYLEECAN.
 
 ## Step 7: Adding some tests
 
 Any new feature should come with a test script. Please visit our
-[test contribution guideline](test.contribution.md) page for advice on how to write good tests.
+[test contribution guideline](test.contribution) page for advice on how to write good tests.
 
 Step 8: Adding your Slot to the GUI
 -----------------------------------
