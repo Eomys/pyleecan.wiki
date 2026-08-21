@@ -9,7 +9,7 @@ code:
 -   **Second step: Contribute to the code**
 -   **Third step: Submit your contribution**
 
-You can also watch the first part of this [webinar replay](webinar_3.md) for a step-by-step video tutorial.
+You can also watch the first part of this [webinar replay](webinar_3) for a step-by-step video tutorial.
 
 Talk about it
 -------------
@@ -19,8 +19,8 @@ feature, a new topology, etc.), we recommend to talk about it to make
 sure that it doesn't already exist (for instance) or to be guided on how
 to do it. There are two ways to talk about contributing to pyleecan:
 
--   open an [issue](https://github.com/Eomys/pyleecan/issues) or a [discussion](https://github.com/Eomys/pyleecan/discussions) on github
--   send a message to the [PYLEECAN mailing list](mailto:pyleecan@framalistes.org) to contact the maintainers.
+-   open an [issue](https://github.com/Eomys/pyleecan/issues)
+-   start a [discussion](https://github.com/Eomys/pyleecan/discussions) on github
 
 Contribute to the code
 ----------------------
@@ -30,18 +30,18 @@ Contribute to the code
 Before contributing to the code, you may want to read about how we
 organize the classes and what is the PYLEECAN coding convention.
 
-* [Object Organization](object.organization.md)
-* [Coding Convention](coding.convention.md)
+* [Object Organization](object.organization)
+* [Coding Convention](coding.convention)
 
 ### How to fork Pyleecan
 
-In order to develop in PYLEECAN, you first need to fork and download the source code, following this [tutorial](fork.pyleecan.md).
+In order to develop in PYLEECAN, you first need to fork and download the source code, following this [tutorial](fork.pyleecan).
 
 ### How to create your own branch
 
 Before starting to develop, we recommend that you create your own branch
 in order to cleanly track your modifications. To do so, please follow
-this [tutorial](creating.branch.md).
+this [tutorial](creating.branch).
 
 ### How to implement your modifications
 
@@ -53,15 +53,15 @@ The main steps to implement a new feature are:
 -   validate that everything works (and that it will always do) by
     adding tests
 
-This [tutorial](tuto.add.slot.md) on how to add a new slot gives an example
+This [tutorial](tuto.add.slot) on how to add a new slot gives an example
 of code contribution. We recommend to read it before starting a
 contribution.
 
-This [tutorial](test.contribution.md) provides guidelines to add tests.
+This [tutorial](test.contribution) provides guidelines to add tests.
 
 Submit your contribution
 ------------------------
 
 Once the development steps done, you will be able to share your work to
 the PYLEECAN community. To do that, please follow this
-[tutorial](integrate.contribution.md).
+[tutorial](integrate.contribution).
