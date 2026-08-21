@@ -51,5 +51,5 @@ will be useable in all pyleecan without further work.
 
 For further information about the main objects:
 
--   [Machie & Simulation Object](machine.object.md)
--   [Output Object](output.object.md)
+-   [Machie & Simulation Object](machine.object)
+-   [Output Object](output.object)
