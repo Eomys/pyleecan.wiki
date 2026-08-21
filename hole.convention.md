@@ -11,7 +11,7 @@ For the definition of the hole geometry with build_geometry() the following conv
 
 - each surface must have a label like "Rotor-0_HoleMag_R0-T0-S0" following these rules:
 
-    - As for all surfaces the first part is the lamination label and the second part is the surface type (cf [labels conventions](https://pyleecan.org/label.convention.html))
+    - As for all surfaces the first part is the lamination label and the second part is the surface type (cf [labels conventions](label.convention))
 
     - The "Radial/R" index correspond to the index of the hole in the lamination.hole list. As a convention the holes in this list are ordered from inner to outer but this is not mandatory.
 
