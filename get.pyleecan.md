@@ -91,7 +91,7 @@ If you plan to run the tutorials, you can also install:
 This method is dedicated to the ones that want to contribute to pyleecan or to interact with the code.
 All the features are available even the ones we are currently working on.
 
-The following steps are the short version of the ["how to fork pyleecan"](fork.pyleecan.md) tutorial.
+The following steps are the short version of the ["how to fork pyleecan"](fork.pyleecan) tutorial.
 
 1.  Getting Git
     For this method you will first need to install
@@ -108,7 +108,7 @@ The following steps are the short version of the ["how to fork pyleecan"](fork.p
     which will create a copy of the repository in your Github projects. The
     forked repository will enable you to send
     modifications from your fork to the main project on Github with
-    code.contribution:"pull-request" (see also this [tutorial](integrate.contribution.md)).
+    code.contribution:"pull-request" (see also this [tutorial](integrate.contribution)).
 
 3.  Clone the project
     You can now **clone** the forked version of Pyleecan in your Github projects (either though command line or the tool you have
@@ -130,4 +130,4 @@ requirements-full.txt is a file at the root of the code folder.
 
         python -m pytest ./Tests -m "not long_5s"
 
-More details on this command are available in the [tests contribution page](test.contribution.md).
+More details on this command are available in the [tests contribution page](test.contribution).
