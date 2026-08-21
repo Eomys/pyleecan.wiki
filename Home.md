@@ -50,7 +50,9 @@ Getting started
 
 - [Prerequisites](prerequisite)
 - [Install PYLEECAN](get.pyleecan)
-- [Project Organization](project.organization)
 - [Tutorials](tutorials)
-- [Developement Guidelines](development)
+- [Project Organization](project.organization)
 - [Media](media)
+- [Developement Guidelines](development)
+- [Coding Convention](code.convention)
+
