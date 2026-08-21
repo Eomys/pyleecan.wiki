@@ -53,7 +53,7 @@ The command to run all the tests is: :
 
     python -m pytest
 
-More details on this command are available in the [tests contribution page](./tests_tutorials/test.contribution.Pyleecan.md).
+More details on this command are available in the [tests contribution page](test.contribution.Pyleecan).
 
 Commit
 ------
@@ -86,7 +86,7 @@ Finally, in the red rectangle on the image, **a meaningful message must
 be provided** to explain what is the purpose of the modification
 contained in the commit. These messages are important to understand what
 is going on in the project. Some commit message conventions can be found
-on the [coding convention page](coding.convention.md).
+on the [coding convention page](coding.convention).
 
 When the commit is ready, click on the "commit" button on the bottom
 left. The following window should open:
