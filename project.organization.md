@@ -11,7 +11,7 @@ File organization
 The files of PYLEECAN 1.0 are sorted in several folders according to the
 following rules:
 
--   **Classes** folder contains all the classes built by the [code generator](class.generation.md).
+-   **Classes** folder contains all the classes built by the [code generator](class.generation).
 
 -   **Methods** folder contains all the methods of the classes sorted in
     subfolder by types:
