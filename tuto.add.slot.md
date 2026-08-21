@@ -177,7 +177,7 @@ corresponding Arc1.
 
 build_geometry_wind defines the "Winding area". It creates several
 *SurfLine* objects according to the number of requested surface/layers.
-Each surface must be labeled: [Wind]()\<S or R\>_R\<Radial
+Each surface must be labeled: Wind\<S or R\>_R\<Radial
 id\>_T\<Tangential id\>_S0 With \<S or R\> for Stator or Rotor and the
 radial and tangential id are defined as follow (left image):
 
@@ -211,9 +211,7 @@ Each method has a dedicated docstring that can be copy/paste/edit:
 
 ![](_static/tuto_slot_docstring.PNG)
 
-These docstrings are important since they are automatically scanned to
-generate [this website](pyleecan.Classes.SlotW10.md). So please always provide some well-defined docstring, it
-will help others to use the slot.
+These docstrings are important to enable others to understand your code and use your objects.
 
 ## Step 6: Integrating your contribution into PYLEECAN
 
