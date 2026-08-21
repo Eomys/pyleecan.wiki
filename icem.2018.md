@@ -34,6 +34,4 @@ including electromagnetics, heat transfer and vibro-acoustic analysis.
 Pre-print
 ---------
 
-The paper can be downloaded [here](https://www.pyleecan.org/publications/pid5329885.pdf).
-
-The oral presentation can be downloaded [here](https://www.pyleecan.org/publications/2018_09_05_pyleecan_a_new_open_software_project.pdf).
+The paper is available on [ResearchGate](https://www.researchgate.net/publication/328520511_Pyleecan_An_Open-Source_Python_Object-Oriented_Software_for_the_Multiphysic_Design_Optimization_of_Electrical_Machines)
