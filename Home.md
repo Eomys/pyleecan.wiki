@@ -53,3 +53,4 @@ Getting started
 - [Project Organization](project.organization)
 - [Tutorials](tutorials)
 - [Developement Guidelines](development)
+- [Media](media)
