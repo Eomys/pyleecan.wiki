@@ -59,7 +59,7 @@ Tests\Methods\Slot\test_HoleM50_meth.py .......
 
 ## To go further
 
-To see more conventions: [click here](more.conventions.md).
+To see more conventions: [click here](more.conventions).
 
 
 
