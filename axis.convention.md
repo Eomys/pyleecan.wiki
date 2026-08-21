@@ -44,7 +44,7 @@ The LamSlotWind D axis is defined so its angle is the first angle where
 the fundamental of the unit mmf (and of the flux) is maximum at t=0.
 This definition also matches the alpha axis, since the first phase
 current has its maximum at t=0. The unit mmf computation follows the
-[winding conventions](./winding.convention.md) and by definition LamSlotWind
+[winding conventions](winding.convention) and by definition LamSlotWind
 has evenly distributed slots.
 
 This definition was set to enable to define the Machine method
