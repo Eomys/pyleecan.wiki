@@ -5,10 +5,10 @@ The purpose of this section is to present some global tutorial on how to
 use Pyleecan. These first tutorials are an introduction to Pyleecan that
 we recommand to read in order.
 
-* [How to define a machine](01_tuto_Machine.md)
-* [How to define a simulation to call FEMM](02_tuto_Simulation_FEMM.md) 
-* [How to plot results](03_tuto_Plots.md)
-* [How to set the Operating Point](04_tuto_Operating_point.md)
+* [How to define a machine](01_tuto_Machine)
+* [How to define a simulation to call FEMM](02_tuto_Simulation_FEMM) 
+* [How to plot results](03_tuto_Plots)
+* [How to set the Operating Point](04_tuto_Operating_point)
 * [How to compute currents, voltage and torque using the Electrical Module](05_tuto_Elec.md)
 * [How to compute magnetic forces using Force Module](06_tuto_Force.md)
 * [How to compute losses using Loss Module](07_tuto_loss.md)
