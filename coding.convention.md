@@ -195,8 +195,8 @@ Geometrical convention
 Here is a list of article about some global geometrical conventions in
 pyleecan:
 
-* [Slot Conventions](slot.convention.md)
-* [Winding Conventons](winding.convention.md)
-* [Hole Conventons](hole.convention.md)
-* [Label Conventons](label.convention.md)
-* [Axis Conventons](axis.convention.md)
+* [Slot Conventions](slot.convention)
+* [Winding Conventions](winding.convention)
+* [Hole Conventions](hole.convention)
+* [Label Conventions](label.convention)
+* [Axis Conventions](axis.convention)
