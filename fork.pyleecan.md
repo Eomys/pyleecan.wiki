@@ -53,7 +53,7 @@ The forked repository will allow you to freely experiment with changes
 without affecting the original project. Later you will be able to send
 modifications from your fork to the main project on Github with a
 ["pull-request"](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) 
-(see also this [tutorial](integrate.contribution.md)).
+(see also this [tutorial](integrate.contribution)).
 
 You can also click on "Watch" (red square on the
 picture) to choose how you want to be notified of the activities of the
