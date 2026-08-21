@@ -99,4 +99,4 @@ For each tests in the class, the __setup_method__ will be called at the start of
 
 ## To go Further
 
-Want to contribute? [Check those guidelines.](how.to.contribute.md)
+Want to contribute? [Check those guidelines.](how.to.contribute)
