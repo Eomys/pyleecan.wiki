@@ -54,5 +54,5 @@ Getting started
 - [Project Organization](project.organization)
 - [Media](media)
 - [Developement Guidelines](development)
-- [Coding Convention](code.convention)
+- [Coding Convention](coding.convention)
 
