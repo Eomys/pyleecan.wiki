@@ -14,7 +14,7 @@ slot opening if the slot is not symmetrical).
 - Points are named Px, their complex coordinate is Zx. The arc center points are named Pcx in
 schematics.
 
-![](_static/slot_convention_1.png)
+![](_static/slot_convention_1.PNG)
 
 -   The top of the slot is the closest part to the bore radius, the
     bottom of the slot is the closest part to the yoke (for both outer
@@ -34,11 +34,11 @@ schematics.
     radius.
 
 Slot geometry convention (external lamination): 
-![](_static/slot_convention_2.png)
+![](_static/slot_convention_2.PNG)
 
 Slot geometry convention (internal lamination):
 
-![](_static/slot_convention_3.png)
+![](_static/slot_convention_3.PNG)
 
 -   The opening angle of the slot is the angle of the arc formed by the
     first and last points of the slot along the lamination bore radius,
