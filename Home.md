@@ -40,7 +40,7 @@ Origin and Current Status of the Project
 - Star of Slot Winding (with [swat-em](https://swat-em.readthedocs.io/en/latest/)) and User Defined Winding
 - Generic Geometry modeler to draw complex machines in the software coupled with PYLEECAN
 - Notches (Yoke and Bore) / Uneven Bore or Yoke shape (compatible with slot/notches) / Machine with more than 2 laminations
-Examples can be found in the [gallery](https://pyleecan.org/gallery.html).
+Examples can be found in the [gallery](gallery).
 
 If you are interested by a topology or a specific model, you can [open an issue](https://github.com/Eomys/pyleecan/issues) or a [discussion](https://github.com/Eomys/pyleecan/discussions) on the project Github repository to talk about it. We will gladly explain how to develop it yourself or we will add it to the development list. We are always looking for experimental data and model validation based on the last scientific research work. 
 Even if you don't have time to work on pyleecan, sharing your expertise will be valued by the community. 
