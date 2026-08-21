@@ -38,7 +38,7 @@ generator will still work.
 Here are the meaning and the use of the column:
 
 -   <span style="color:green">Variable name</span>: The name of the property to create in the object. It
-    must be in English and follow the [pyleecan naming rules](./coding.convention.md)
+    must be in English and follow the [pyleecan naming rules](coding.convention)
 -   <span style="color:green">Unit</span>: This field is for documentation only and is not used in the
     generation
 -   <span style="color:green">Description (EN)</span>: We use this definition to create the help text of
@@ -76,7 +76,7 @@ Class creation
 --------------
 
 To add a class, the only thing to do is to create a CSV file named with
-the class name and fill it with the two tables in [How is the documentation organized](./class.generation.md). The CSV file
+the class name and fill it with the two tables in [How is the documentation organized](class.generation). The CSV file
 created will be added in **/Generator/ClassesRef/\<Group\>/\<Class
 name\>** with the right group name and finally call the class generator.
 
@@ -112,6 +112,6 @@ generated in each class consists of:
 
 For futher information about the class generation process:
 
-* [Generation process](generation.process.md)
-    * [The gen_dict structure](generation.process.md#the-gen-dict-structure)
-    * [File Organization](generation.process.md#file-organization)
+* [Generation process](generation.process)
+    * [The gen_dict structure](generation.process#the-gen-dict-structure)
+    * [File Organization](generation.process#file-organization)
