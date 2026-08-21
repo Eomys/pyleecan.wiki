@@ -29,20 +29,20 @@ with CSV name (class name) as key and dictionary as value.
 The third level corresponds to the data of a class (or the sheet of the
 CSV file). These new dictionaries contain the following keys:
 
--   [properties](green): a list of dictionaries with key matching the CSV sheet
+-   **properties**: a list of dictionaries with key matching the CSV sheet
     column: name, type, min, max, value, desc (one dictionary for each
     property of the class)
--   [constants](green): a list of dictionaries with the key name, value (one for
+-   **constants**: a list of dictionaries with the key name, value (one for
     each constant of the class)
--   [methods](green): a list of all the class method names
--   [daughters](green): a list of all the class daughter names (generated
+-   **methods**: a list of all the class method names
+-   **daughters**: a list of all the class daughter names (generated
     according to the "mother" columns)
--   [package](green): name of the group of the class (same as the first
+-   **package**: name of the group of the class (same as the first
     dictionary key, but useful for generation)
--   [desc](green): a string with the description of the class (for help text)
--   [mother](green): a string with the mother class name (if empty, FrozenClass
+-   **desc**: a string with the description of the class (for help text)
+-   **mother**: a string with the mother class name (if empty, FrozenClass
     will be used as default)
--   [path](green): path to the corresponding csv file
+-   **path**: path to the corresponding csv file
 
 For instance, the description of the parameter H0 of Slot_Type_1_0 is
 stored in:
