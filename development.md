@@ -54,4 +54,4 @@ do. We have sorted the guidelines in three groups:
 * [Doc Contribution](doc.contribution)
     * [Docstring & Sphinx](doc.contribution#docstring-sphinx)
     * [Doc contributing guidelines](doc.contribution#doc-contributing-guidelines)
-* [Test Contribution](tests_tutorials/test.contribution)
+* [Test Contribution](test.contribution)
