@@ -3,18 +3,18 @@ Tutorials
 
 The purpose of this section is to present some global tutorial on how to
 use Pyleecan. These first tutorials are an introduction to Pyleecan that
-we recommand to read in order.
+we recommend to read in order.
 
-* [How to define a machine](01_tuto_Machine)
-* [How to define a simulation to call FEMM](02_tuto_Simulation_FEMM) 
-* [How to plot results](03_tuto_Plots)
-* [How to set the Operating Point](04_tuto_Operating_point)
-* [How to compute currents, voltage and torque using the Electrical Module](05_tuto_Elec)
-* [How to compute magnetic forces using Force Module](06_tuto_Force)
-* [How to compute losses using Loss Module](07_tuto_loss)
+* [How to define a machine](https://github.com/Eomys/pyleecan/blob/master/Tutorials/01_tuto_Machine.ipynb)
+* [How to define a simulation to call FEMM](https://github.com/Eomys/pyleecan/blob/master/Tutorials/02_tuto_Simulation_FEMM.ipynb) 
+* [How to plot results](https://github.com/Eomys/pyleecan/blob/master/Tutorials/03_tuto_Plots.ipynb)
+* [How to set the Operating Point](https://github.com/Eomys/pyleecan/blob/master/Tutorials/04_tuto_Operating_point.ipynb)
+* [How to compute currents, voltage and torque using the Electrical Module](https://github.com/Eomys/pyleecan/blob/master/Tutorials/05_tuto_Elec.ipynb)
+* [How to compute magnetic forces using Force Module](https://github.com/Eomys/pyleecan/blob/master/Tutorials/06_tuto_Force.ipynb)
+* [How to compute losses using Loss Module](https://github.com/Eomys/pyleecan/blob/master/Tutorials/07_tuto_loss.ipynb)
 * [How to run a multi-simulation](tuto_multisimulation)
-* [How to run a Parameter Sweep of Variable speed simulation](08_tuto_MultiSim)
-* [How to solve optimization problem in Pyleecan](09_tuto_Optimization) 
+* [How to run a Parameter Sweep of Variable speed simulation](https://github.com/Eomys/pyleecan/blob/master/Tutorials/08_tuto_MultiSim.ipynb)
+* [How to solve optimization problem in Pyleecan](https://github.com/Eomys/pyleecan/blob/master/Tutorials/09_tuto_Optimization.ipynb) 
 * [How to add a new slot in Pyleecan](tuto.add.slot)
 
 How to run the tutorial
