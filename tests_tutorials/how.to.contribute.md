@@ -88,7 +88,7 @@ def square(param1):
 ```
 
 In this case one needs to commit his modifications and make a pull request to 
-[submit his contribution](https://pyleecan.org/code.contribution.html) to the [pyleecan](https://github.com/Eomys/pyleecan) code repository. 
+[submit his contribution](code.contribution) to the [pyleecan](https://github.com/Eomys/pyleecan) code repository. 
 Once his modifications merged, the doc will be regenerated and update the website ourselves.
 * By adding (or correcting) a .md file, for instance
   * if one has developed a new feature and he want to make a tutorial, he can add new “.md” files. [Check this documentation](https://agea.github.io/tutorial.md/)
@@ -97,9 +97,9 @@ Once his modifications merged, the doc will be regenerated and update the websit
   Then he should again submits his contribution on pyleecan-doc repository to share with the community. 
   After his modifications merged and the html pages regenerated, the submitted documentation will be available on the PYLEECAN website.
   
-[For more information about the documentation.](https://pyleecan.org/doc.contribution.html)
+[For more information about the documentation.](doc.contribution)
 
 ## To go Further
 
-In pyleecan, we can also test the GUI. [Here is a another tutorial.](how.to.unit.test.GUI.md)
-You can also investigate the performances of your code with the [profiler](how.to.profile.md).
+In pyleecan, we can also test the GUI. [Here is a another tutorial.](how.to.unit.test.GUI)
+You can also investigate the performances of your code with the [profiler](how.to.profile).
