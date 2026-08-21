@@ -6,8 +6,4 @@ This page gather the resources of the second webinar that was organized by [Gree
 
 -   Friday 6th November 15h-17h (GMT+1): How to contribute to pyleecan? Github projects, Object Oriented Programming
 
-Here is the replay of the webinar:
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/fseQEwEZdiA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-The presentation is available [here](https://www.pyleecan.org/notebook/Pyleecan_webinar_Contribution.zip).
+Here is the replay of the webinar: [https://www.youtube.com/watch?v=fseQEwEZdiA](https://www.youtube.com/watch?v=fseQEwEZdiA)
