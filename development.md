@@ -8,8 +8,8 @@ sorts of contributions (new features, documentation, etc.) and we will
 be glad to include yours in the project.
 
 Before starting to contribute, make sure that you have
-[a working pyleecan](get.pyleecan.md) and that you know
-[how to use it](tutorials.md).
+[a working pyleecan](get.pyleecan) and that you know
+[how to use it](tutorials).
 
 What to contribute to ?
 -----------------------
@@ -47,11 +47,11 @@ guidelines, but it will be easier to include your modifications if you
 do. We have sorted the guidelines in three groups:
 
 
-* [Code Contribution](code.contribution.md)
-    * [Talk about it](code.contribution.md#talk-about-it)
-    * [Contribute to the code](code.contribution.md#contribute-to-the-code)
-    * [Submit your contribution](code.contribution.md#submit-your-contribution)
-* [Doc Contribution](doc.contributions.md)
-    * [Docstring & Sphinx](doc.contribution.md#docstring-sphinx)
-    * [Doc contributing guidelines](doc.contribution.md#doc-contributing-guidelines)
-* [Test Contribution](tests_tutorials/test.contribution.Pyleecan.md)
+* [Code Contribution](code.contribution)
+    * [Talk about it](code.contribution#talk-about-it)
+    * [Contribute to the code](code.contribution#contribute-to-the-code)
+    * [Submit your contribution](code.contribution#submit-your-contribution)
+* [Doc Contribution](doc.contributions)
+    * [Docstring & Sphinx](doc.contribution#docstring-sphinx)
+    * [Doc contributing guidelines](doc.contribution#doc-contributing-guidelines)
+* [Test Contribution](tests_tutorials/test.contribution.Pyleecan)
