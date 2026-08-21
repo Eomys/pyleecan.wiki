@@ -33,7 +33,7 @@ All labels definition and important functions are gathered in pyleecan/Functions
 
 
     | <span style="color:red">NOT TO DO</span> | if "Stator" in label:   |
-    | ---------------------------------------- | ------------------------|
+    | ---------------------------------------- | ----------------------- |
     | <span style="color:green">TO DO</span>   | if STATOR_LAB in label: |
 
 
@@ -42,7 +42,7 @@ It also enables to find quickly where each label is used by searching for the co
 The function "decode_label" must be called when checking a surface type. It enables to check the proper part of the label easily:
 
 
-    | <span style="color:red">NOT TO DO</span> | if WIND_LAB in label:   |
-    | ---------------------------------------- | ------------------------|
+    | <span style="color:red">NOT TO DO</span> | if WIND_LAB in label:                             |
+    | ---------------------------------------- | ------------------------------------------------- |
     | <span style="color:green">TO DO</span>   | if WIND_LAB in decode_label(label)["surf_type"]): |
 
