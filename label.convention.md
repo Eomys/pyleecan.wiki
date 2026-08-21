@@ -31,14 +31,18 @@ How to handle labels:
 ---------------------
 All labels definition and important functions are gathered in pyleecan/Functions/labels.py. All label definition (in build_geometry methods for instance) must use the variables defined in this file to make sure that the label are consistent and to enable renaming/extend them ("Stator" => "Stat" for instance).
 
+
     | <span style="color:red">NOT TO DO</span> | if "Stator" in label:   |
     | ---------------------------------------- | ------------------------|
     | <span style="color:green">TO DO</span>   | if STATOR_LAB in label: |
+
 
 It also enables to find quickly where each label is used by searching for the corresponding import.
 
 The function "decode_label" must be called when checking a surface type. It enables to check the proper part of the label easily:
 
+
     | <span style="color:red">NOT TO DO</span> | if WIND_LAB in label:   |
     | ---------------------------------------- | ------------------------|
     | <span style="color:green">TO DO</span>   | if WIND_LAB in decode_label(label)["surf_type"]): |
+
